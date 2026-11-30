@@ -786,8 +786,8 @@ for (g in 1:length(group.actif)) {
           ind.col <- ind.col + group.mod[g]-sum(list.type.var[[g]]=="quanti")-sum(list.type.var[[g]]=="quanti.sup")
         }
       }
-	  
-      if(!is.null(ind.excl.act)) ind.col.act <- ind.col.act[-ind.excl.act]
+#      if(!is.null(ind.excl.act)) ind.col.act <- ind.col.act[-ind.excl.act]
+      if(!is.null(ind.excl.act)) ind.col.act <- setdiff(ind.col.act,ind.excl.act)
 
       if (!is.null(ind.col.sup)) {
             coord.quali.sup <- coord.quali[ind.col.sup,,drop=FALSE]
